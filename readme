@@ -1,0 +1,36 @@
+# 🏋️ X-Prime Academy Landing Page
+
+## 📝 Descrição do Projeto
+
+Este projeto é a Landing Page (Página de Destino) da academia X-Prime, desenvolvida com o objetivo de demonstrar habilidades avançadas em **Front-End (HTML5 e CSS3)**, com foco em responsividade, performance e manutenção de código. O layout replica um design moderno, apresentando seções complexas como cards de vantagens, destaque de aplicativo e carrossel de unidades.
+
+## ⚙️ Tecnologias e Conceitos Chave
+
+* **HTML5:** Estrutura semântica da página.
+* **CSS3:** Estilização e layout.
+* **JavaScript:** Lógica de interatividade para o carrossel de unidades e efeito de arraste.
+* **Design Responsivo:** Uso extensivo de **Media Queries**, `flex-wrap`, e funções como **`clamp()`** para tipografia fluida.
+* **Variáveis CSS (`:root`):** Para facilitar a manutenção e a troca de temas de cores e tipografia.
+* **Flexbox:** Utilizado em praticamente todas as seções para alinhamento e distribuição de espaço.
+
+## 🎨 Documentação de Estilização (CSS)
+
+### Variáveis Globais (`:root`)
+
+O projeto utiliza variáveis CSS para centralizar cores, tipografia e pesos de fonte, facilitando a manutenção e a customização.
+
+### Estrutura de Layout e Responsividade
+
+O projeto é construído sobre Flexbox e um sistema de **Mobile-First** implícito, garantindo que o conteúdo se adapte:
+
+| Seção | Layout Principal | Responsividade (Abaixo de 768px) |
+| :--- | :--- | :--- |
+| **Hero (`.secao-principal`)** | `display: flex; justify-content: space-between;` | `flex-direction: column;` (Empilha o conteúdo). |
+| **Destaque App (`.secao-detalhe`)** | `align-items: flex-end;` (Cola o mockup do celular na base). | `flex-direction: column;` (Empilha o texto sobre o mockup). |
+| **Vantagens (`.cards-container`)** | `flex-wrap: wrap;` e `flex: 1 1 300px;` | Cards se ajustam para ocupar 100% da largura em telas menores. |
+
+### Componentes Chave
+
+| Componente | Propriedade CSS Principal | Detalhe Técnico |
+| :--- | :--- | :--- |
+| **Tipografia** | `font-size: clamp(...)` | Garante que os
